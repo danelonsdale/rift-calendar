@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rift Training Today</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a coach's daily card, terse and certain
+   IDEA: a race number plate pinned over the season's elevation profile
+   PICTURE: today's session set large, over a ridge line of the 34-week volume with a "you are here" pin
+   COLOUR and TYPE: basalt ink, glacier blue support, lava orange accent; Barlow Condensed titles, Inter body
+   LAYOUT: one column, today first, week strip, profile, then reference drawers */
+:root{color-scheme:light dark;
+--bg:light-dark(#eef2f4,#101214);--card:light-dark(#ffffff,#1a1d20);--ink:light-dark(#121416,#eceff1);
+--mute:light-dark(#5b646b,#9aa4ab);--line:light-dark(#d5dde2,#2b3035);--glacier:light-dark(#2f7fa3,#6fb6d6);
+--lava:#e8572a;--lavaSoft:light-dark(#fde5dc,#3a1f16);--ridge:light-dark(#c9d3d9,#2c3237)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:680px;margin:0 auto;padding:16px max(4vw,14px) 48px}
+h1,h2,.big{font-family:'Barlow Condensed',Inter,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:4px 0 14px}
+header h1{font-size:28px}header .cd{color:var(--mute);font-size:14px;white-space:nowrap}
+header .cd b{color:var(--lava);font-family:'Barlow Condensed';font-size:24px}
+.plate{background:var(--card);border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(0,0,0,.06);position:relative;overflow:hidden}
+.plate::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--lava)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--mute);font-size:14px;margin-top:4px}
+.chip{background:var(--lavaSoft);color:var(--lava);font-weight:600;border-radius:999px;padding:2px 10px;font-size:13px}
+.chip.rec{background:transparent;border:1px solid var(--line);color:var(--mute)}
+.big{font-size:clamp(32px,8vw,46px);margin:10px 0 6px}
+.note{color:var(--mute);margin:0 0 10px}
+.row{display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0 2px}
+.row .k{flex:none;width:72px;font-size:13px;color:var(--mute);padding-top:2px}
+.row ol{margin:6px 0 0;padding-left:20px;color:var(--ink)}.row ol li{margin:2px 0}
+.flag{background:var(--lavaSoft);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:15px}
+.nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:12px 0}
+button{font:inherit;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--glacier);outline-offset:2px}
+button.primary{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.done{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:15px}
+.done input{width:22px;height:22px;accent-color:var(--lava)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:8px 0 18px}
+.week button{min-height:64px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--mute)}
+.week button .bar{width:60%;background:var(--glacier);border-radius:2px}
+.week button.sel{border-color:var(--lava);color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1px var(--lava)}
+.week button.ok{background:light-dark(#e6f0f4,#16242b)}
+h2{font-size:22px;margin:22px 0 8px}
+.fig{position:relative;height:120px;background:var(--card);border-radius:12px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+details{background:var(--card);border-radius:12px;padding:4px 14px;margin:8px 0}
+summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}
+details ol,details ul{margin:4px 0 12px;padding-left:20px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:4px 0 12px}
+th,td{text-align:left;padding:6px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+a{color:var(--glacier)}
+.full{display:block;text-align:center;margin:18px 0 0;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:600;min-height:44px}
+@media(prefers-reduced-motion:no-preference){.plate{transition:opacity .15s}.fade{opacity:.35}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>The Rift · 200 km</h1><div class="cd" id="cd"></div></header>
+
+<div class="plate" id="plate"></div>
+<div class="nav">
+  <button id="prev" aria-label="Previous day">‹ Prev</button>
+  <button id="today" class="primary">Today</button>
+  <button id="next" aria-label="Next day">Next ›</button>
+</div>
+
+<div class="week" id="week" aria-label="This week"></div>
+
+<h2>Season</h2>
+<div class="fig" id="fig" role="img" aria-label="Weekly training hours across the 34-week plan, with the selected week marked"></div>
+
+<h2>Reference</h2>
+<details><summary>Strength A: lower + pull</summary><ol>
+<li>Rear-foot-elevated split squat, kettlebell held at the chest: 4 × 8–12 per leg</li>
+<li>Single-leg RDL with the kettlebell: 3 × 8 per leg</li>
+<li>Pull-ups: 4 sets, stopping 1–2 reps short of failure</li>
+<li>One-arm kettlebell row: 3 × 10–12 per side</li>
+<li>Kettlebell swing: 3 × 15</li></ol></details>
+<details><summary>Strength B: upper + core</summary><ol>
+<li>One-arm kettlebell overhead press: 4 × 6–10 per side</li>
+<li>Push-ups, feet elevated or on handles: 4 sets, 1–2 short of failure</li>
+<li>Chin-ups: 3 sets, 1–2 short of failure</li>
+<li>Kettlebell floor press: 3 × 10–12 per side</li>
+<li>Hanging knee or leg raises: 3 × 10–15</li>
+<li>Suitcase carry: 3 × 40 m per side</li></ol></details>
+<details><summary>Strength C: full body</summary><ol>
+<li>Kettlebell clean and press: 5 × 5 per side</li>
+<li>Goblet squat, 3 s on the way down: 3 × 12</li>
+<li>Pull-ups: 3 sets</li>
+<li>Swings: 5 × 10, 30 s rest</li></ol>
+<p>Progress in this order: reps to the top of the range → 3 s lowering or a 2 s pause → add a set → harder variation → heavier bell. Gym day: swap A for squat or trap-bar deadlift 4 × 5, RDL 3 × 8, weighted pull-ups; swap B for bench 4 × 6–8, overhead press 3 × 8.</p></details>
+<details><summary>Zones</summary><div class="scroll"><table>
+<tr><th>Zone</th><th>% FTP</th><th>Feel</th></tr>
+<tr><td>Z1</td><td>&lt; 55%</td><td>Very easy spin</td></tr>
+<tr><td>Z2</td><td>56–75%</td><td>Full sentences</td></tr>
+<tr><td>Z3</td><td>76–90%</td><td>Short phrases</td></tr>
+<tr><td>Sweet spot</td><td>88–94%</td><td>Hard but steady</td></tr>
+<tr><td>Z4</td><td>95–105%</td><td>A few words</td></tr>
+<tr><td>Z5</td><td>106–120%</td><td>Can't talk</td></tr></table></div></details>
+<details><summary>Fueling</summary><div class="scroll"><table>
+<tr><th>Ride</th><th>Carbs</th><th>Fluid</th><th>Sodium</th></tr>
+<tr><td>&lt; 90 min</td><td>Optional</td><td>To thirst</td><td>—</td></tr>
+<tr><td>90 min – 3 h</td><td>60 g/h</td><td>500–750 ml/h</td><td>500 mg/h</td></tr>
+<tr><td>3 h+ / race</td><td>80–90 g/h</td><td>500–750 ml/h</td><td>500–1,000 mg/h</td></tr></table></div>
+<p>Daily: protein 160–190 g (40+ g a meal), creatine 3–5 g. Cut through Apr 18 at 300–500 kcal under maintenance, never around rides. Maintenance from Apr 19.</p></details>
+<details><summary>Shoot-week floor</summary><ul>
+<li>3 × 45–60 min Z2 on the trainer, before call or on wrap days</li>
+<li>1 × 30-minute full-body lift</li>
+<li>Long ride only if you have a day off</li>
+<li>Don't make up missed hours. Repeat the last completed week instead.</li></ul></details>
+
+<a class="full" href="__DOC__">Open the full training plan ›</a>
+</div>
+
+<script>
+{
+const DAYS = __DAYS__;
+const RACE = '2027-07-24';
+const byDate = new Map(DAYS.map((d, i) => [d.date, i]));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STR = {
+  A: ['Rear-foot-elevated split squat 4 × 8–12/leg','Single-leg RDL 3 × 8/leg','Pull-ups 4 sets','One-arm KB row 3 × 10–12/side','KB swing 3 × 15'],
+  B: ['One-arm KB overhead press 4 × 6–10/side','Push-ups 4 sets','Chin-ups 3 sets','KB floor press 3 × 10–12/side','Hanging knee/leg raises 3 × 10–15','Suitcase carry 3 × 40 m/side'],
+  C: ['KB clean and press 5 × 5/side','Goblet squat 3 × 12 (3 s down)','Pull-ups 3 sets','Swings 5 × 10, 30 s rest']
+};
+const localISO = d => { const z = new Date(d.getTime() - d.getTimezoneOffset() * 60000); return z.toISOString().slice(0, 10); };
+const todayIdx = () => { const t = localISO(new Date()); if (byDate.has(t)) return byDate.get(t); return t < DAYS[0].date ? 0 : DAYS.length - 1; };
+const fromHash = () => { const m = /^#d(\d{4})(\d{2})(\d{2})$/.exec(location.hash); if (!m) return null; const k = `${m[1]}-${m[2]}-${m[3]}`; return byDate.has(k) ? byDate.get(k) : null; };
+let idx = fromHash() ?? todayIdx();
+
+let done = {};
+try { done = JSON.parse(localStorage.getItem('rift-done') || '{}'); } catch (e) { done = {}; }
+const saveDone = () => { try { localStorage.setItem('rift-done', JSON.stringify(done)); } catch (e) {} };
+
+const fmtDate = iso => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', {weekday: 'long', month: 'short', day: 'numeric'});
+const daysTo = iso => Math.round((new Date(RACE + 'T12:00:00') - new Date(iso + 'T12:00:00')) / 86400000);
+
+function strengthList(s) {
+  const m = /Strength ([ABC])/.exec(s || '');
+  if (!m) return '';
+  const upperOnly = /upper body only/.test(s);
+  const items = STR[m[1]].filter((x, i) => !upperOnly || i !== 5);
+  return `<ol>${items.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
+}
+
+function renderPlate() {
+  const d = DAYS[idx];
+  const isToday = d.date === localISO(new Date());
+  const race = d.date === RACE;
+  const head = race ? 'Race day' : (isToday ? 'Today' : '');
+  const mainTitle = d.ride;
+  const strRow = d.str ? `<div class="row"><div class="k">${/Mobility/.test(d.str) ? 'Mobility' : 'Strength'}</div><div>${esc(d.str)}${strengthList(d.str)}</div></div>` : '';
+  const notes = (d.actual ? `<div class="flag">Logged from Strava: ${esc(d.actual)}</div>` : '') + d.notes.map(n => `<div class="flag">${esc(n)}</div>`).join('');
+  const st = {missed: 'Missed', moved: 'Moved'}[d.status] || '';
+  document.getElementById('plate').innerHTML = `
+    <div class="meta">${head ? `<strong style="color:var(--ink)">${esc(head)}</strong>` : ''}<span>${esc(fmtDate(d.date))}</span>
+      <span class="chip">Week ${d.wk} · ${esc(d.ph)}</span>${d.rec ? '<span class="chip rec">Recovery week</span>' : ''}${st ? `<span class="chip rec">${st}</span>` : ''}</div>
+    <div class="big">${esc(mainTitle)}</div>
+    ${d.rideNote ? `<p class="note">${esc(d.rideNote)}</p>` : ''}
+    ${strRow}${notes}
+    <label class="done"><input type="checkbox" id="donebox" ${(done[d.date] || d.status === 'done') ? 'checked' : ''}> Done</label>`;
+  document.getElementById('donebox').addEventListener('change', e => { if (e.target.checked) done[d.date] = 1; else delete done[d.date]; saveDone(); renderWeek(); });
+  const n = daysTo(localISO(new Date()));
+  document.getElementById('cd').innerHTML = n > 0 ? `<b>${n}</b> days to go` : (n === 0 ? '<b>Race day</b>' : 'Done. Well ridden.');
+}
+
+function renderWeek() {
+  const d = DAYS[idx];
+  const wk = DAYS.filter(x => x.wk === d.wk);
+  const max = Math.max(...DAYS.map(x => x.min));
+  document.getElementById('week').innerHTML = wk.map(x => {
+    const i = byDate.get(x.date);
+    const lab = new Date(x.date + 'T12:00:00').toLocaleDateString('en-US', {weekday: 'short'});
+    const h = Math.max(2, Math.round(x.min / max * 26));
+    return `<button data-i="${i}" class="${i === idx ? 'sel' : ''} ${(done[x.date] || x.status === 'done') ? 'ok' : ''}" aria-label="${esc(fmtDate(x.date))}: ${esc(x.ride)}"><span>${esc(lab)}</span><span class="bar" style="height:${x.min ? h : 2}px;opacity:${x.min ? 1 : .25}"></span><span>${x.min ? Math.round(x.min / 6) / 10 + 'h' : '—'}</span></button>`;
+  }).join('');
+}
+
+const fig = document.getElementById('fig');
+function drawFig() {
+  const W = fig.clientWidth, H = fig.clientHeight, pad = 10;
+  const weeks = [...new Set(DAYS.map(d => d.wk))].map(w => ({w, h: DAYS.filter(d => d.wk === w).reduce((s, d) => s + d.min, 0) / 60}));
+  const mx = Math.max(...weeks.map(x => x.h));
+  const x = i => pad + i * (W - pad * 2) / (weeks.length - 1);
+  const y = v => H - 22 - v / mx * (H - 44);
+  const pts = weeks.map((k, i) => `${x(i).toFixed(1)},${y(k.h).toFixed(1)}`).join(' ');
+  const cur = weeks.findIndex(k => k.w === DAYS[idx].wk);
+  const ck = weeks.at(cur);
+  fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}">
+    <polygon points="${x(0)},${H - 22} ${pts} ${x(weeks.length - 1)},${H - 22}" fill="var(--ridge)"/>
+    <polyline points="${pts}" fill="none" stroke="var(--glacier)" stroke-width="2"/>
+    <line x1="${x(cur)}" x2="${x(cur)}" y1="${y(ck.h) - 4}" y2="${H - 22}" stroke="var(--lava)" stroke-width="2"/>
+    <circle cx="${x(cur)}" cy="${y(ck.h)}" r="5" fill="var(--lava)"/>
+    <text x="${Math.min(Math.max(x(cur), 40), W - 40)}" y="14" text-anchor="middle" font-size="12" fill="var(--ink)">Wk ${ck.w} · ${ck.h.toFixed(1)} h</text>
+    <text x="${pad}" y="${H - 6}" font-size="11" fill="var(--mute)">Nov 30</text>
+    <text x="${W - pad}" y="${H - 6}" font-size="11" fill="var(--mute)" text-anchor="end">Jul 24 · Race</text>
+  </svg>`;
+}
+const ro = new ResizeObserver(drawFig);
+ro.observe(fig);
+
+function go(i) {
+  idx = Math.max(0, Math.min(DAYS.length - 1, i));
+  const k = 'd' + DAYS[idx].date.replace(/-/g, '');
+  try { history.replaceState(null, '', '#' + k); } catch (e) {}
+  renderPlate(); renderWeek(); drawFig();
+}
+document.getElementById('prev').addEventListener('click', () => go(idx - 1));
+document.getElementById('next').addEventListener('click', () => go(idx + 1));
+document.getElementById('today').addEventListener('click', () => go(todayIdx()));
+document.getElementById('week').addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); });
+document.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(idx - 1); if (e.key === 'ArrowRight') go(idx + 1); });
+window.addEventListener('hashchange', () => { const h = fromHash(); if (h !== null && h !== idx) go(h); });
+go(idx);
+}
+</script>
+</body>
+</html>

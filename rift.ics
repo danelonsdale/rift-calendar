@@ -1,0 +1,2755 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rift-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rift Training
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:rift-20261130@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:W1 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nBook a DEXA sc
+ an this week.\nWeek 1 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20261130
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261130
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261201@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:W1 · Trainer 1 h: FTP test (20-min protocol)
+DESCRIPTION:Trainer 1 h: FTP test (20-min protocol)\nWarm up 20 min\, then 
+ a 20-min all-out effort. FTP = 95% of average power. Update your zones.\nB
+ aseline: weight\, waist at the navel\, max strict pull-ups.\nWeek 1 · Pre
+ p\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261201
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261201
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261202@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:W1 · Z2 30 min + Strength B
+DESCRIPTION:Z2 30 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 1 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 261202
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261202
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261203@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:W1 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 1 · Prep\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261203
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261203
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261204@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:W1 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 1 · Prep\nhttps://claude.a
+ i/artifact/TkFsWafNs4jhYQ52693UWU#d20261204
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261204
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261205@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:W1 · Long ride 1.5 h
+DESCRIPTION:Long ride 1.5 h\nZ2. Trainer is fine if the weather is bad. Car
+ bs 60 g/h on rides over 90 min.\nWeek 1 · Prep\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20261205
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261205
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261206@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:W1 · Z2 45 min + Strength C
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength C: full body (30 min)
+ \nWeek 1 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261
+ 206
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261206
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261207@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:W2 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 2 · Prep
+ \nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261207
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261208@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:W2 · Trainer 1 h: Z2 steady
+DESCRIPTION:Trainer 1 h: Z2 steady\nConversational pace the whole ride.\nWe
+ ek 2 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261208
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261208
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261209@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:W2 · Z2 30 min + Strength B
+DESCRIPTION:Z2 30 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 2 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 261209
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261209
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261210@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:W2 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 2 · Prep\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261210
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261210
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261211@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:W2 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 2 · Prep\nhttps://claude.a
+ i/artifact/TkFsWafNs4jhYQ52693UWU#d20261211
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261211
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261212@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:W2 · Long ride 2 h
+DESCRIPTION:Long ride 2 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 2 · Prep\nhttps://claude.ai/artifact/
+ TkFsWafNs4jhYQ52693UWU#d20261212
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261212
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261213@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:W2 · Z2 1 h + Strength C
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength C: full body (30 min)\nW
+ eek 2 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261213
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261213
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261214@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:W3 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 3 · Prep
+ \nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261214
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261215@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:W3 · Trainer 1h15: Z2 steady
+DESCRIPTION:Trainer 1h15: Z2 steady\nConversational pace the whole ride.\nW
+ eek 3 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261215
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261215
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261216@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:W3 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 3 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 261216
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261216
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261217@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:W3 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 3 · Prep\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261217
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261217
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261218@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:W3 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 3 · Prep\nhttps://claude.a
+ i/artifact/TkFsWafNs4jhYQ52693UWU#d20261218
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261218
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261219@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:W3 · Long ride 2 h
+DESCRIPTION:Long ride 2 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 3 · Prep\nhttps://claude.ai/artifact/
+ TkFsWafNs4jhYQ52693UWU#d20261219
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261219
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261220@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:W3 · Z2 1h15 + Strength C
+DESCRIPTION:Z2 1h15\nConversational pace.\nStrength C: full body (30 min)\n
+ Week 3 · Prep\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261220
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261220
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261221@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:W4 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nWeek 
+ 4 · Prep · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693
+ UWU#d20261221
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261222@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:W4 · Trainer 30 min: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 30 min: Z2 easy with 4 × 30 s spin-ups\nRecovery week:
+  keep it easy.\nWeek 4 · Prep · Recovery week\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20261222
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261223@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:W4 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 4 · Prep · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261223
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261224@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:W4 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 4 · Prep · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261224
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261224
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261225@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:W4 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 4 · Prep · Recovery week\
+ nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261225
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261225
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261226@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:W4 · Long ride 1.5 h
+DESCRIPTION:Long ride 1.5 h\nZ2. Trainer is fine if the weather is bad. Car
+ bs 60 g/h on rides over 90 min.\nWeek 4 · Prep · Recovery week\nhttps://
+ claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261226
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261226
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261227@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:W4 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 4 · Prep · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261227
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261228@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:W5 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 5 · Base
+  1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261228
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261229@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:W5 · Trainer 1 h: Tempo 3 × 15 min Z3
+DESCRIPTION:Trainer 1 h: Tempo 3 × 15 min Z3\n5 min easy between efforts. 
+ Z3 = 76–90% FTP.\nWeek 5 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs
+ 4jhYQ52693UWU#d20261229
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261229
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261230@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:W5 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 5 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d
+ 20261230
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261230
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20261231@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:W5 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 5 · Base 1\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261231
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20261231
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270101@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:W5 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 5 · Base 1\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270101
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270101
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270102@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:W5 · Long ride 2.5 h
+DESCRIPTION:Long ride 2.5 h\nZ2. Trainer is fine if the weather is bad. Car
+ bs 60 g/h on rides over 90 min.\nWeek 5 · Base 1\nhttps://claude.ai/artif
+ act/TkFsWafNs4jhYQ52693UWU#d20270102
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270102
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270103@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:W5 · Z2 1 h + Strength C
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength C: full body (30 min)\nW
+ eek 5 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202701
+ 03
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270103
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270104@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:W6 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 6 · Base
+  1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270104
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270104
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270105@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:W6 · Trainer 1h15: Tempo 3 × 15 min Z3
+DESCRIPTION:Trainer 1h15: Tempo 3 × 15 min Z3\n5 min easy between efforts.
+  Z3 = 76–90% FTP.\nWeek 6 · Base 1\nhttps://claude.ai/artifact/TkFsWafN
+ s4jhYQ52693UWU#d20270105
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270105
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270106@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:W6 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 6 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d
+ 20270106
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270106
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270107@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:W6 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 6 · Base 1\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270107
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270107
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270108@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:W6 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 6 · Base 1\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270108
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270108
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270109@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:W6 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 6 · Base 1\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270109
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270110@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:W6 · Z2 1h15 + Strength C
+DESCRIPTION:Z2 1h15\nConversational pace.\nStrength C: full body (30 min)\n
+ Week 6 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270
+ 110
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270110
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270111@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:W7 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 7 · Base
+  1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270111
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270111
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270112@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:W7 · Trainer 1h15: Tempo 3 × 15 min Z3
+DESCRIPTION:Trainer 1h15: Tempo 3 × 15 min Z3\n5 min easy between efforts.
+  Z3 = 76–90% FTP.\nWeek 7 · Base 1\nhttps://claude.ai/artifact/TkFsWafN
+ s4jhYQ52693UWU#d20270112
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270112
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270113@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:W7 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 7 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70113
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270113
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270114@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:W7 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 7 · Base 1\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270114
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270115@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:W7 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 7 · Base 1\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270115
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270115
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270116@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:W7 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 7 · Base 1\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270116
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270117@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:W7 · Z2 1h15 + Strength C
+DESCRIPTION:Z2 1h15\nConversational pace.\nStrength C: full body (30 min)\n
+ Week 7 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270
+ 117
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270117
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270118@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:W8 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nWeek 
+ 8 · Base 1 · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270118
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270118
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270119@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:W8 · Trainer 45 min: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 45 min: Z2 easy with 4 × 30 s spin-ups\nRecovery week:
+  keep it easy.\nWeek 8 · Base 1 · Recovery week\nhttps://claude.ai/artif
+ act/TkFsWafNs4jhYQ52693UWU#d20270119
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270120@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:W8 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 8 · Base 1 · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270120
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270120
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270121@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:W8 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 8 · Base 1 · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270121
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270122@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:W8 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 8 · Base 1 · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270122
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270123@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:W8 · Long ride 2 h
+DESCRIPTION:Long ride 2 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 8 · Base 1 · Recovery week\nhttps://
+ claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270123
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270123
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270124@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:W8 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 8 · Base 1 · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270124
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270125@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:W9 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 9 · Base
+  1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270125
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270126@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:W9 · Trainer 1h15: Tempo 3 × 15 min Z3
+DESCRIPTION:Trainer 1h15: Tempo 3 × 15 min Z3\n5 min easy between efforts.
+  Z3 = 76–90% FTP.\nWeek 9 · Base 1\nhttps://claude.ai/artifact/TkFsWafN
+ s4jhYQ52693UWU#d20270126
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270126
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270127@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:W9 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 9 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d
+ 20270127
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270128@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:W9 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 9 · Base 1\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270128
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270128
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270129@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:W9 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 9 · Base 1\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270129
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270129
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270130@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:W9 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 9 · Base 1\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270130
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270130
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270131@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:W9 · Z2 1h15 + Strength C
+DESCRIPTION:Z2 1h15\nConversational pace.\nStrength C: full body (30 min)\n
+ Week 9 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270
+ 131
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270131
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270201@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:W10 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 10 · Bas
+ e 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270201
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270201
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270202@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:W10 · Trainer 1h15: Tempo 3 × 15 min Z3
+DESCRIPTION:Trainer 1h15: Tempo 3 × 15 min Z3\n5 min easy between efforts.
+  Z3 = 76–90% FTP.\nWeek 10 · Base 1\nhttps://claude.ai/artifact/TkFsWaf
+ Ns4jhYQ52693UWU#d20270202
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270202
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270203@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:W10 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 10 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270203
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270203
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270204@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:W10 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 10 · Base 1\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270204
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270204
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270205@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:W10 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 10 · Base 1\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270205
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270205
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270206@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:W10 · Long ride 3.5 h
+DESCRIPTION:Long ride 3.5 h\nZ2. Trainer is fine if the weather is bad. Car
+ bs 60 g/h on rides over 90 min.\nWeek 10 · Base 1\nhttps://claude.ai/arti
+ fact/TkFsWafNs4jhYQ52693UWU#d20270206
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270206
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270207@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:W10 · Z2 1h15 + Strength C
+DESCRIPTION:Z2 1h15\nConversational pace.\nStrength C: full body (30 min)\n
+ Week 10 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d2027
+ 0207
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270208@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:W11 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 11 · Bas
+ e 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270208
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270208
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270209@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:W11 · Trainer 1h15: Tempo 3 × 15 min Z3
+DESCRIPTION:Trainer 1h15: Tempo 3 × 15 min Z3\n5 min easy between efforts.
+  Z3 = 76–90% FTP.\nWeek 11 · Base 1\nhttps://claude.ai/artifact/TkFsWaf
+ Ns4jhYQ52693UWU#d20270209
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270209
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270210@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:W11 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 11 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270210
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270210
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270211@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:W11 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 11 · Base 1\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270211
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270211
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270212@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:W11 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 11 · Base 1\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270212
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270212
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270213@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:W11 · Long ride 3.5 h
+DESCRIPTION:Long ride 3.5 h\nCHECKPOINT: 3.5 h at Z2. Should feel like you 
+ could do another hour.\nWeek 11 · Base 1\nhttps://claude.ai/artifact/TkFs
+ WafNs4jhYQ52693UWU#d20270213
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270213
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270214@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:W11 · Z2 1h15 + Strength C
+DESCRIPTION:Z2 1h15\nConversational pace.\nStrength C: full body (30 min)\n
+ Week 11 · Base 1\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d2027
+ 0214
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270215@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:W12 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nWeek 
+ 12 · Base 1 · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270215
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270215
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270216@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:W12 · Trainer 1 h: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 1 h: Z2 easy with 4 × 30 s spin-ups\nRecovery week: ke
+ ep it easy.\nWeek 12 · Base 1 · Recovery week\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270216
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270216
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270217@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:W12 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 12 · Base 1 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270217
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270217
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270218@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:W12 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 12 · Base 1 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270218
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270218
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270219@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:W12 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 12 · Base 1 · Recovery we
+ ek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270219
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270219
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270220@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:W12 · Long ride 2 h
+DESCRIPTION:Long ride 2 h\nZ2. Trainer is fine if the weather is bad. Carbs
+  60 g/h on rides over 90 min.\nWeek 12 · Base 1 · Recovery week\nhttps:/
+ /claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270220
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270220
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270221@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:W12 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 12 · Base 1 · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270221
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270222@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:W13 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 13 · Bas
+ e 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270222
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270223@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:W13 · Trainer 1h15: FTP test (20-min protocol)
+DESCRIPTION:Trainer 1h15: FTP test (20-min protocol)\nWarm up 20 min\, then
+  a 20-min all-out effort. FTP = 95% of average power. Update your zones.\n
+ Checkpoint: max pull-ups (target +3 over baseline). FTP target +5–10%.\n
+ Week 13 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d2027
+ 0223
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270224@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:W13 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 13 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270224
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270224
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270225@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:W13 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 13 · Base 2\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270225
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270225
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270226@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:W13 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 13 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270226
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270226
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270227@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:W13 · Long ride 3.5 h
+DESCRIPTION:Long ride 3.5 h\nZ2\, outdoors when you can. Practice race food
+  at 60–80 g carbs/h.\nWeek 13 · Base 2\nhttps://claude.ai/artifact/TkFs
+ WafNs4jhYQ52693UWU#d20270227
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270228@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:W13 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 13 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270228
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270301@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:W14 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 14 · Bas
+ e 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270301
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270301
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270302@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:W14 · Trainer 1h15: Sweet spot 2 × 20 min
+DESCRIPTION:Trainer 1h15: Sweet spot 2 × 20 min\n88–94% FTP\, 5 min easy
+  between.\nWeek 14 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270302
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270302
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270303@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:W14 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 14 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270303
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270303
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270304@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:W14 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 14 · Base 2\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270304
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270304
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270305@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:W14 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 14 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270305
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270306@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:W14 · Long ride 4 h
+DESCRIPTION:Long ride 4 h\nZ2\, outdoors when you can. Practice race food a
+ t 60–80 g carbs/h.\nWeek 14 · Base 2\nhttps://claude.ai/artifact/TkFsWa
+ fNs4jhYQ52693UWU#d20270306
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270307@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:W14 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 14 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270307
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270307
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270308@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:W15 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 15 · Bas
+ e 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270308
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270308
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270309@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:W15 · Trainer 1h15: Sweet spot 2 × 20 min
+DESCRIPTION:Trainer 1h15: Sweet spot 2 × 20 min\n88–94% FTP\, 5 min easy
+  between.\nWeek 15 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270309
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270309
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270310@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:W15 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 15 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270310
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270310
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270311@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:W15 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 15 · Base 2\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270311
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270311
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270312@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:W15 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 15 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270312
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270313@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:W15 · Long ride 4 h
+DESCRIPTION:Long ride 4 h\nZ2\, outdoors when you can. Practice race food a
+ t 60–80 g carbs/h.\nWeek 15 · Base 2\nhttps://claude.ai/artifact/TkFsWa
+ fNs4jhYQ52693UWU#d20270313
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270314@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:W15 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 15 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270314
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270314
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270315@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:W16 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nWeek 
+ 16 · Base 2 · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270315
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270315
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270316@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:W16 · Trainer 45 min: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 45 min: Z2 easy with 4 × 30 s spin-ups\nRecovery week:
+  keep it easy.\nWeek 16 · Base 2 · Recovery week\nhttps://claude.ai/arti
+ fact/TkFsWafNs4jhYQ52693UWU#d20270316
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270316
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270317@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:W16 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 16 · Base 2 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270317
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270317
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270318@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:W16 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 16 · Base 2 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270318
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270319@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:W16 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 16 · Base 2 · Recovery we
+ ek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270319
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270320@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:W16 · Long ride 2.5 h
+DESCRIPTION:Long ride 2.5 h\nZ2\, outdoors when you can. Practice race food
+  at 60–80 g carbs/h.\nWeek 16 · Base 2 · Recovery week\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270320
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270320
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270321@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:W16 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 16 · Base 2 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270321
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270322@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:W17 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 17 · Bas
+ e 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270322
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270322
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270323@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:W17 · Trainer 1h15: Sweet spot 3 × 20 min
+DESCRIPTION:Trainer 1h15: Sweet spot 3 × 20 min\n88–94% FTP\, 5 min easy
+  between.\nWeek 17 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270323
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270323
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270324@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:W17 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 17 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270324
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270324
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270325@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:W17 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 17 · Base 2\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270325
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270325
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270326@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:W17 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 17 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270326
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270327@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:W17 · Long ride 4.5 h
+DESCRIPTION:Long ride 4.5 h\nZ2\, outdoors when you can. Practice race food
+  at 60–80 g carbs/h.\nWeek 17 · Base 2\nhttps://claude.ai/artifact/TkFs
+ WafNs4jhYQ52693UWU#d20270327
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270327
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270328@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:W17 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 17 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270328
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270328
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270329@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:W18 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 18 · Bas
+ e 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270329
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270329
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270330@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:W18 · Trainer 1h15: Sweet spot 3 × 20 min
+DESCRIPTION:Trainer 1h15: Sweet spot 3 × 20 min\n88–94% FTP\, 5 min easy
+  between.\nWeek 18 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270330
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270330
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270331@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:W18 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 18 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270331
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270331
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270401@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:W18 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 18 · Base 2\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270401
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270401
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270402@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:W18 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 18 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270402
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270403@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:W18 · Long ride 4.5 h
+DESCRIPTION:Long ride 4.5 h\nZ2\, outdoors when you can. Practice race food
+  at 60–80 g carbs/h.\nWeek 18 · Base 2\nhttps://claude.ai/artifact/TkFs
+ WafNs4jhYQ52693UWU#d20270403
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270403
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270404@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:W18 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 18 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270404
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270405@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:W19 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 19 · Bas
+ e 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270405
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270405
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270406@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:W19 · Trainer 1h15: Sweet spot 3 × 20 min
+DESCRIPTION:Trainer 1h15: Sweet spot 3 × 20 min\n88–94% FTP\, 5 min easy
+  between.\nWeek 19 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270406
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270407@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:W19 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B: upper + core (40 m
+ in)\nWeek 19 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270407
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270408@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:W19 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 19 · Base 2\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270408
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270409@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:W19 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 19 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270409
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270410@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:W19 · Long ride 5 h
+DESCRIPTION:Long ride 5 h\nCHECKPOINT: 5 h at Z2\, fueling 60–80 g/h.\nWe
+ ek 19 · Base 2\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202704
+ 10
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270410
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270411@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:W19 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 19 · Base 2\nhttps://claud
+ e.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270411
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270412@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:W20 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nDEXA 
+ #2. Target: fat down\, lean mass within 2 lb of baseline.\nWeek 20 · Base
+  2 · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270412
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270412
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270413@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:W20 · Trainer 45 min: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 45 min: Z2 easy with 4 × 30 s spin-ups\nRecovery week:
+  keep it easy.\nWeek 20 · Base 2 · Recovery week\nhttps://claude.ai/arti
+ fact/TkFsWafNs4jhYQ52693UWU#d20270413
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270413
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270414@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:W20 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 20 · Base 2 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270414
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270414
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270415@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:W20 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 20 · Base 2 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270415
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270415
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270416@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:W20 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 20 · Base 2 · Recovery we
+ ek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270416
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270416
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270417@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:W20 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nZ2\, outdoors when you can. Practice race food a
+ t 60–80 g carbs/h.\nWeek 20 · Base 2 · Recovery week\nhttps://claude.a
+ i/artifact/TkFsWafNs4jhYQ52693UWU#d20270417
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270417
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270418@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:W20 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 20 · Base 2 · Recovery 
+ week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270418
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270419@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:W21 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nCut ends. Eat 
+ at maintenance from today\, scaled to training load.\nWeek 21 · Build\nht
+ tps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270419
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270420@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:W21 · Trainer 1 h: FTP test (20-min protocol)
+DESCRIPTION:Trainer 1 h: FTP test (20-min protocol)\nWarm up 20 min\, then 
+ a 20-min all-out effort. FTP = 95% of average power. Update your zones.\nW
+ eek 21 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202704
+ 20
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270420
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270421@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:W21 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 21 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70421
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270421
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270422@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:W21 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 21 · Build\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270422
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270423@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:W21 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 21 · Build\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270423
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270423
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270424@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:W21 · Long ride 5 h
+DESCRIPTION:Long ride 5 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 21 · Build\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270424
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270425@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:W21 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 21 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270425
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270426@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:W22 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 22 · Bui
+ ld\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270426
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270426
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270427@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:W22 · Trainer 1 h: Threshold 3 × 12 min Z4
+DESCRIPTION:Trainer 1 h: Threshold 3 × 12 min Z4\n95–105% FTP\, 6 min ea
+ sy between.\nWeek 22 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270427
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270428@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:W22 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 22 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70428
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270428
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270429@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:W22 · Trainer 1 h: VO2 5 × 4 min Z5
+DESCRIPTION:Trainer 1 h: VO2 5 × 4 min Z5\n106–120% FTP\, 4 min easy bet
+ ween. Stop if power fades more than 5%.\nWeek 22 · Build\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270429
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270429
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270430@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:W22 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 22 · Build\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270430
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270430
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270501@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:W22 · Long ride 5.5 h
+DESCRIPTION:Long ride 5.5 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. 
+ Race food at 80–90 g carbs/h.\nWeek 22 · Build\nhttps://claude.ai/artif
+ act/TkFsWafNs4jhYQ52693UWU#d20270501
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270501
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270502@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:W22 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 22 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270502
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270502
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270503@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:W23 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 23 · Bui
+ ld\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270503
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270503
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270504@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:W23 · Trainer 1 h: Threshold 3 × 12 min Z4
+DESCRIPTION:Trainer 1 h: Threshold 3 × 12 min Z4\n95–105% FTP\, 6 min ea
+ sy between.\nWeek 23 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270504
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270504
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270505@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:W23 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 23 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70505
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270506@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:W23 · Trainer 1 h: VO2 5 × 4 min Z5
+DESCRIPTION:Trainer 1 h: VO2 5 × 4 min Z5\n106–120% FTP\, 4 min easy bet
+ ween. Stop if power fades more than 5%.\nWeek 23 · Build\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270506
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270507@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:W23 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 23 · Build\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270507
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270508@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:W23 · Long ride 6 h
+DESCRIPTION:Long ride 6 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 23 · Build\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270508
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270508
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270509@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:W23 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 23 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270509
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270510@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:W24 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nWeek 
+ 24 · Build · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ526
+ 93UWU#d20270510
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270510
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270511@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:W24 · Trainer 45 min: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 45 min: Z2 easy with 4 × 30 s spin-ups\nRecovery week:
+  keep it easy.\nWeek 24 · Build · Recovery week\nhttps://claude.ai/artif
+ act/TkFsWafNs4jhYQ52693UWU#d20270511
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270511
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270512@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:W24 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 24 · Build · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270512
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270512
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270513@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:W24 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 24 · Build · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270513
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270513
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270514@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:W24 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 24 · Build · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270514
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270515@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:W24 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 24 · Build · Recovery week\nhttps://
+ claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270515
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270515
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270516@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:W24 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 24 · Build · Recovery week
+ \nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270516
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270516
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270517@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:W25 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 25 · Bui
+ ld\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270517
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270518@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:W25 · Trainer 1 h: Threshold 3 × 12 min Z4
+DESCRIPTION:Trainer 1 h: Threshold 3 × 12 min Z4\n95–105% FTP\, 6 min ea
+ sy between.\nWeek 25 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270518
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270518
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270519@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:W25 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 25 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70519
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270519
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270520@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:W25 · Trainer 1 h: VO2 5 × 4 min Z5
+DESCRIPTION:Trainer 1 h: VO2 5 × 4 min Z5\n106–120% FTP\, 4 min easy bet
+ ween. Stop if power fades more than 5%.\nWeek 25 · Build\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270520
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270520
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270521@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:W25 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 25 · Build\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270521
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270521
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270522@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:W25 · Long ride 6 h
+DESCRIPTION:Long ride 6 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 25 · Build\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270522
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270523@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:W25 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 25 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270523
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270524@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:W26 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 26 · Bui
+ ld\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270524
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270525@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:W26 · Trainer 1 h: Threshold 3 × 12 min Z4
+DESCRIPTION:Trainer 1 h: Threshold 3 × 12 min Z4\n95–105% FTP\, 6 min ea
+ sy between.\nWeek 26 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270525
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270525
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270526@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:W26 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 26 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70526
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270526
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270527@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:W26 · Trainer 1 h: VO2 5 × 4 min Z5
+DESCRIPTION:Trainer 1 h: VO2 5 × 4 min Z5\n106–120% FTP\, 4 min easy bet
+ ween. Stop if power fades more than 5%.\nWeek 26 · Build\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270527
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270527
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270528@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:W26 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 26 · Build\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270528
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270529@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:W26 · Long ride 6.5 h
+DESCRIPTION:Long ride 6.5 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. 
+ Race food at 80–90 g carbs/h.\nWeek 26 · Build\nhttps://claude.ai/artif
+ act/TkFsWafNs4jhYQ52693UWU#d20270529
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270529
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270530@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:W26 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 26 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270530
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270530
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270531@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:W27 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A: lower + pull (40 min)\nWeek 27 · Bui
+ ld\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270531
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270531
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270601@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:W27 · Trainer 1 h: Threshold 3 × 12 min Z4
+DESCRIPTION:Trainer 1 h: Threshold 3 × 12 min Z4\n95–105% FTP\, 6 min ea
+ sy between.\nWeek 27 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52
+ 693UWU#d20270601
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270601
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270602@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:W27 · Z2 1 h + Strength B
+DESCRIPTION:Z2 1 h\nConversational pace.\nStrength B: upper + core (40 min)
+ \nWeek 27 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70602
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270602
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270603@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:W27 · Trainer 1 h: VO2 5 × 4 min Z5
+DESCRIPTION:Trainer 1 h: VO2 5 × 4 min Z5\n106–120% FTP\, 4 min easy bet
+ ween. Stop if power fades more than 5%.\nWeek 27 · Build\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270603
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270603
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270604@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:W27 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 27 · Build\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270604
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270605@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:W27 · Long ride 7 h
+DESCRIPTION:Long ride 7 h\nCHECKPOINT: outdoor gravel\, 1\,500 m+ of climbi
+ ng\, 80–90 g carbs/h. No bonk\, no GI trouble.\nWeek 27 · Build\nhttps:
+ //claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270605
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270605
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270606@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:W27 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 27 · Build\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20
+ 270606
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270607@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:W28 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\, nothing to fail
+ ure\nRecovery week: about 60% of normal volume. Sleep and eat well.\nGear 
+ lock: tires\, gearing\, bags\, clothing all final by now.\nWeek 28 · Buil
+ d · Recovery week\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202
+ 70607
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270608@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:W28 · Trainer 1 h: Z2 easy with 4 × 30 s spin-ups
+DESCRIPTION:Trainer 1 h: Z2 easy with 4 × 30 s spin-ups\nRecovery week: ke
+ ep it easy.\nWeek 28 · Build · Recovery week\nhttps://claude.ai/artifact
+ /TkFsWafNs4jhYQ52693UWU#d20270608
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270609@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:W28 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 28 · Build · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270609
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270609
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270610@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:W28 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 28 · Build · Recovery w
+ eek\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270610
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270611@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:W28 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 28 · Build · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270611
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270612@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:W28 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 28 · Build · Recovery week\nhttps://
+ claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270612
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270612
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270613@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:W28 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 28 · Build · Recovery wee
+ k\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270613
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270613
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270614@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:W29 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A\, 2 sets each\, nothing to failure\nWe
+ ek 29 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d2027
+ 0614
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270614
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270615@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:W29 · Trainer 1 h: Gravel tempo 3 × 20 min Z3
+DESCRIPTION:Trainer 1 h: Gravel tempo 3 × 20 min Z3\nRide the efforts on c
+ limbs if you are outdoors.\nWeek 29 · Specific\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270615
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270615
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270616@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:W29 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B\, 2 sets each\nWeek
+  29 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202706
+ 16
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270616
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270617@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:W29 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 29 · Specific\nhttps://c
+ laude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270617
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270618@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:W29 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 29 · Specific\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270618
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270618
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270619@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:W29 · Long ride 7 h
+DESCRIPTION:Long ride 7 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 29 · Specific\nhttps://claude.ai/arti
+ fact/TkFsWafNs4jhYQ52693UWU#d20270619
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270620@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:W29 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 29 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270620
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270620
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270621@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:W30 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A\, 2 sets each\, nothing to failure\nWe
+ ek 30 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d2027
+ 0621
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270621
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270622@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:W30 · Trainer 1 h: Gravel tempo 3 × 20 min Z3
+DESCRIPTION:Trainer 1 h: Gravel tempo 3 × 20 min Z3\nRide the efforts on c
+ limbs if you are outdoors.\nWeek 30 · Specific\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270622
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270622
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270623@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:W30 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B\, 2 sets each\nWeek
+  30 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202706
+ 23
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270624@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:W30 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 30 · Specific\nhttps://c
+ laude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270624
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270624
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270625@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:W30 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 30 · Specific\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270625
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270625
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270626@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:W30 · Long ride 8 h
+DESCRIPTION:Long ride 8 h\nRACE SIMULATION: full race kit\, race food at 80
+ –90 g carbs/h\, about 2\,000 m of climbing. Checkpoint: fine to ride eas
+ y tomorrow.\nWeek 30 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhY
+ Q52693UWU#d20270626
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270627@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:W30 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 30 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270627
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270628@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:W31 · Off · Strength A
+DESCRIPTION:Off the bike\nStrength A\, 2 sets each\, nothing to failure\nWe
+ ek 31 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d2027
+ 0628
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270629@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:W31 · Trainer 1 h: Gravel tempo 3 × 20 min Z3
+DESCRIPTION:Trainer 1 h: Gravel tempo 3 × 20 min Z3\nRide the efforts on c
+ limbs if you are outdoors.\nWeek 31 · Specific\nhttps://claude.ai/artifac
+ t/TkFsWafNs4jhYQ52693UWU#d20270629
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270629
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270630@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:W31 · Z2 45 min + Strength B
+DESCRIPTION:Z2 45 min\nConversational pace.\nStrength B\, 2 sets each\nWeek
+  31 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d202706
+ 30
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270630
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270701@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:W31 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 31 · Specific\nhttps://c
+ laude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270701
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270702@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:W31 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 31 · Specific\nhttps://cla
+ ude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270702
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270703@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:W31 · Long ride 6 h
+DESCRIPTION:Long ride 6 h\nOutdoor gravel. Z2 with Z3 allowed on climbs. Ra
+ ce food at 80–90 g carbs/h.\nWeek 31 · Specific\nhttps://claude.ai/arti
+ fact/TkFsWafNs4jhYQ52693UWU#d20270703
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270703
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270704@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:W31 · Back-to-back Z2 1h30
+DESCRIPTION:Back-to-back Z2 1h30\nTired legs on purpose. Keep it truly easy
+ .\nWeek 31 · Specific\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#
+ d20270704
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270704
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270705@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:W32 · Off · Strength C
+DESCRIPTION:Off the bike\nStrength C\, light: 2 sets each\nTaper starts. Vo
+ lume drops\; keep a little intensity.\nWeek 32 · Taper\nhttps://claude.ai
+ /artifact/TkFsWafNs4jhYQ52693UWU#d20270705
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270705
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270706@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:W32 · Trainer 1h15: 4 × 4 min Z4
+DESCRIPTION:Trainer 1h15: 4 × 4 min Z4\nShort and sharp. Leave fresh.\nWee
+ k 32 · Taper\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270706
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270707@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:W32 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 32 · Taper\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270707
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270707
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270708@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:W32 · Z2 45 min
+DESCRIPTION:Z2 45 min\nConversational pace.\nWeek 32 · Taper\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270708
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270708
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270709@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:W32 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 32 · Taper\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270709
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270709
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270710@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:W32 · Long ride 4 h
+DESCRIPTION:Long ride 4 h\nZ2\, relaxed. Check the race bike and kit.\nWeek
+  32 · Taper\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270710
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270710
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270711@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:W32 · Z2 1h15
+DESCRIPTION:Z2 1h15\nConversational pace.\nWeek 32 · Taper\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270711
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270712@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:W33 · Off · Strength B
+DESCRIPTION:Off the bike\nStrength B\, upper body only\, 2 sets\nShift slee
+ p earlier each night. Iceland is 4 h ahead of New York.\nWeek 33 · Taper\
+ nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270712
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270712
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270713@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:W33 · Trainer 1 h: 3 × 3 min Z4
+DESCRIPTION:Trainer 1 h: 3 × 3 min Z4\nShort and sharp. Leave fresh.\nWeek
+  33 · Taper\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270713
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270713
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270714@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:W33 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 33 · Taper\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270714
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270714
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270715@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:W33 · Z2 30 min
+DESCRIPTION:Z2 30 min\nConversational pace.\nWeek 33 · Taper\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270715
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270716@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:W33 · Off · Mobility 15 min
+DESCRIPTION:Off the bike\nMobility 15 min\nWeek 33 · Taper\nhttps://claude
+ .ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270716
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270716
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270717@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:W33 · Long ride 3 h
+DESCRIPTION:Long ride 3 h\nZ2\, relaxed. Check the race bike and kit.\nWeek
+  33 · Taper\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270717
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270718@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:W33 · Z2 1 h
+DESCRIPTION:Z2 1 h\nConversational pace.\nWeek 33 · Taper\nhttps://claude.
+ ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270718
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270718
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270719@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:W34 · Travel to Iceland. Rest.
+DESCRIPTION:Travel to Iceland. Rest.\nWeek 34 · Taper\nhttps://claude.ai/a
+ rtifact/TkFsWafNs4jhYQ52693UWU#d20270719
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270720@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:W34 · Easy spin 60–90 min\; check the bike
+DESCRIPTION:Easy spin 60–90 min\; check the bike\nZ1–Z2 only. Make sure
+  everything survived the flight.\nWeek 34 · Taper\nhttps://claude.ai/arti
+ fact/TkFsWafNs4jhYQ52693UWU#d20270720
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270720
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270721@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:W34 · Z2 45 min\, short course preview
+DESCRIPTION:Z2 45 min\, short course preview\nEasy. Look at the gravel and 
+ the first river crossing if you can.\nWeek 34 · Taper\nhttps://claude.ai/
+ artifact/TkFsWafNs4jhYQ52693UWU#d20270721
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270722@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:W34 · Rest. Packet pickup\, food prep
+DESCRIPTION:Rest. Packet pickup\, food prep\nWeek 34 · Taper\nhttps://clau
+ de.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270722
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270723@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:W34 · Openers 30 min: 3 × 1 min hard
+DESCRIPTION:Openers 30 min: 3 × 1 min hard\nEasy spin with 3 × 1 min at a
+ bout 110% FTP. Big carb dinner\, bottles mixed\, bike ready.\nWeek 34 · T
+ aper\nhttps://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270723
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270723
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rift-20270724@rift-calendar
+DTSTAMP:20261128T184951Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:RACE DAY: The Rift 200 km
+DESCRIPTION:RACE DAY: The Rift 200 km\nStart steady and ride Z2 for the fir
+ st 70 km of climbing. Eat 80–90 g carbs/h from the first hour. Layers on
+  before you get cold.\nWeek 34 · Taper\nhttps://claude.ai/artifact/TkFsWa
+ fNs4jhYQ52693UWU#d20270724
+URL;VALUE=URI:https://claude.ai/artifact/TkFsWafNs4jhYQ52693UWU#d20270724
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
