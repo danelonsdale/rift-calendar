@@ -33,3 +33,16 @@ The base plan is fixed; the record of what actually happened lives in `data/over
 7. If anything was moved or dropped, send Dane one short push notification saying what changed. If everything was done as planned, stay silent.
 
 Dane can also message changes directly ("shoot week starting Mon Dec 14", "swap Tue/Thu", "skip tomorrow"). Apply them as ops the same way, build, push, republish.
+
+## Activity review (hourly check, 6 am–11 pm ET)
+
+1. `git pull`. Read `data/state.json` → `last_reviewed_start` (ISO UTC start time of the newest activity already reviewed).
+2. Strava `list_activities`; keep only activities starting after `last_reviewed_start`. None → stop silently, change nothing, no commit.
+3. For each new activity, oldest first: pull `get_activity_performance` (and streams if useful) and the planned session for that date from `schedule.json`. Write a short review:
+   - one line: what it was vs. what was planned (duration, type)
+   - execution: time in zone, interval hits/misses against the session's % FTP targets, pacing drift, cadence if notable
+   - fueling check on rides over 90 min if Dane logged it in the description
+   - one concrete note for the next session
+   Keep it under ~80 words. Peer tone, no hype.
+4. Send each review as one push notification (title like "Tue W1 FTP test — reviewed"). Do not write reviews into this public repo.
+5. Set `last_reviewed_start` to the newest reviewed activity's start time, commit ("review state") and push. Don't log done/missed here; the nightly sync does that.
