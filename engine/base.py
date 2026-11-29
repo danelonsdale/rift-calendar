@@ -2,6 +2,7 @@
 import json, datetime as dt
 
 START = dt.date(2026, 11, 30)
+LEAD_IN = dt.date(2026, 11, 28)  # plan actually began Sat Nov 28; weekend folds into week 1
 RACE = dt.date(2027, 7, 24)
 
 W = [(1,'Prep',4,1.5,0),(2,'Prep',5,2,0),(3,'Prep',6,2,0),(4,'Prep',3.5,1.5,1),
@@ -55,6 +56,11 @@ def long_note(wk, ph, rec):
 
 def base_days():
   days = []
+  for d, ride, note, m in [
+      (LEAD_IN, 'Z2 ride 60–75 min', 'Plan start. Easy outdoor Z2.', 70),
+      (LEAD_IN + dt.timedelta(days=1), 'Z2 60 min', 'Conversational pace. Climbs under ~180 W.', 60)]:
+      days.append({'date': d.isoformat(), 'wk': 1, 'ph': 'Prep', 'rec': False, 'ride': ride, 'rideNote': note,
+                   'str': '', 'notes': [], 'title': f"W1 · {ride}", 'min': m})
   for (wk, ph, h, l, rec) in W:
       ws = START + dt.timedelta(weeks=wk-1)
       rem = (h - l) * 60

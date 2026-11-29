@@ -1,5 +1,35 @@
 [
 {
+"date": "2026-11-28",
+"wk": 1,
+"ph": "Prep",
+"rec": false,
+"ride": "Z2 ride 60–75 min",
+"rideNote": "Plan start. Easy outdoor Z2.",
+"str": "",
+"notes": [],
+"title": "✓ W1 · Z2 ride 60–75 min",
+"min": 70,
+"status": "done",
+"actual": "Outdoor 67 min, 18.1 mi, avg 155 W",
+"base_title": "W1 · Z2 ride 60–75 min"
+},
+{
+"date": "2026-11-29",
+"wk": 1,
+"ph": "Prep",
+"rec": false,
+"ride": "Z2 60 min",
+"rideNote": "Conversational pace. Climbs under ~180 W.",
+"str": "",
+"notes": [],
+"title": "W1 · Z2 60 min",
+"min": 60,
+"status": "planned",
+"actual": "",
+"base_title": "W1 · Z2 60 min"
+},
+{
 "date": "2026-11-30",
 "wk": 1,
 "ph": "Prep",
