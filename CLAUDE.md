@@ -34,7 +34,9 @@ The base plan is fixed; the record of what actually happened lives in `data/over
 
 Dane can also message changes directly ("shoot week starting Mon Dec 14", "swap Tue/Thu", "skip tomorrow"). Apply them as ops the same way, build, push, republish.
 
-## Activity review (hourly check, 6 am–11 pm ET)
+## Activity review (on request — no automatic polling)
+
+Run this when Dane says he finished an activity. It also picks up any earlier unreviewed activities in his Strava history.
 
 1. `git pull`. Read `data/state.json` → `last_reviewed_start` (ISO UTC start time of the newest activity already reviewed).
 2. Strava `list_activities`; keep only activities starting after `last_reviewed_start`. None → stop silently, change nothing, no commit.
@@ -44,5 +46,5 @@ Dane can also message changes directly ("shoot week starting Mon Dec 14", "swap 
    - fueling check on rides over 90 min if Dane logged it in the description
    - one concrete note for the next session
    Keep it under ~80 words. Peer tone, no hype.
-4. Send each review as one push notification (title like "Tue W1 FTP test — reviewed"). Do not write reviews into this public repo.
+4. Reply with each review in the conversation (push notification only if he's away) (title like "Tue W1 FTP test — reviewed"). Do not write reviews into this public repo.
 5. Set `last_reviewed_start` to the newest reviewed activity's start time, commit ("review state") and push. Don't log done/missed here; the nightly sync does that.
