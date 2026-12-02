@@ -8,5 +8,25 @@
   "op": "done",
   "date": "2026-11-29",
   "actual": "Outdoor 69 min, 17.3 mi, avg 127 W"
+ },
+ {
+  "op": "missed",
+  "date": "2026-11-30"
+ },
+ {
+  "op": "note",
+  "date": "2026-11-30",
+  "text": "Strength A moved to Thu Dec 3"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-03",
+  "str": "Strength A: lower + pull (40 min)",
+  "why": "Strength A moved here from Mon Nov 30 (missed)"
+ },
+ {
+  "op": "done",
+  "date": "2026-12-01",
+  "actual": "Outdoor FTP test 42 min: 20 min @ 202 W → FTP ≈ 192 W"
  }
 ]

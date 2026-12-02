@@ -38,11 +38,12 @@
 "rideNote": "",
 "str": "Strength A: lower + pull (40 min)",
 "notes": [
-"Book a DEXA scan this week."
+"Book a DEXA scan this week.",
+"Strength A moved to Thu Dec 3"
 ],
-"title": "W1 · Off · Strength A",
+"title": "✗ W1 · Off · Strength A",
 "min": 0,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W1 · Off · Strength A"
 },
@@ -57,10 +58,10 @@
 "notes": [
 "Baseline: weight, waist at the navel, max strict pull-ups."
 ],
-"title": "W1 · Trainer 1 h: FTP test (20-min protocol)",
+"title": "✓ W1 · Trainer 1 h: FTP test (20-min protocol)",
 "min": 60,
-"status": "planned",
-"actual": "",
+"status": "done",
+"actual": "Outdoor FTP test 42 min: 20 min @ 202 W → FTP ≈ 192 W",
 "base_title": "W1 · Trainer 1 h: FTP test (20-min protocol)"
 },
 {
@@ -85,9 +86,11 @@
 "rec": false,
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
-"str": "",
-"notes": [],
-"title": "W1 · Z2 30 min",
+"str": "Strength A: lower + pull (40 min)",
+"notes": [
+"Strength A moved here from Mon Nov 30 (missed)"
+],
+"title": "W1 · Z2 30 min + Strength A",
 "min": 30,
 "status": "planned",
 "actual": "",
