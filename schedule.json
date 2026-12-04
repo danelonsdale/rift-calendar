@@ -72,10 +72,12 @@
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
 "str": "Strength B: upper + core (40 min)",
-"notes": [],
-"title": "W1 · Z2 30 min + Strength B",
+"notes": [
+"Strength B moved to Sat Dec 5"
+],
+"title": "✗ W1 · Z2 30 min + Strength B",
 "min": 30,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W1 · Z2 30 min + Strength B"
 },
@@ -118,9 +120,11 @@
 "rec": false,
 "ride": "Long ride 1.5 h",
 "rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
-"str": "",
-"notes": [],
-"title": "W1 · Long ride 1.5 h",
+"str": "Strength B: upper + core (40 min)",
+"notes": [
+"Strength B moved here from Wed Dec 2 (missed)"
+],
+"title": "W1 · Long ride 1.5 h + Strength B",
 "min": 90,
 "status": "planned",
 "actual": "",

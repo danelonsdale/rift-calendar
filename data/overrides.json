@@ -28,5 +28,20 @@
   "op": "done",
   "date": "2026-12-01",
   "actual": "Outdoor FTP test 42 min: 20 min @ 202 W → FTP ≈ 192 W"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-02"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-02",
+  "text": "Strength B moved to Sat Dec 5"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-05",
+  "str": "Strength B: upper + core (40 min)",
+  "why": "Strength B moved here from Wed Dec 2 (missed)"
  }
 ]
