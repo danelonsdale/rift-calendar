@@ -43,5 +43,14 @@
   "date": "2026-12-05",
   "str": "Strength B: upper + core (40 min)",
   "why": "Strength B moved here from Wed Dec 2 (missed)"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-03"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-03",
+  "text": "Strength A dropped: already moved once, no open slot left in W1"
  }
 ]
