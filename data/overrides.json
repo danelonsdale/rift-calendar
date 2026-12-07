@@ -52,5 +52,26 @@
   "op": "note",
   "date": "2026-12-03",
   "text": "Strength A dropped: already moved once, no open slot left in W1"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-05"
+ },
+ {
+  "op": "move",
+  "from": "2026-12-05",
+  "to": "2026-12-06",
+  "ride_only": true,
+  "why": "long ride missed Sat; replaces Sun Z2 45 min"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-05",
+  "text": "Strength B dropped: already moved once, no open slot left in W1"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-05",
+  "str": ""
  }
 ]
