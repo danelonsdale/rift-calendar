@@ -142,11 +142,12 @@
 "rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
 "str": "Strength C: full body (30 min)",
 "notes": [
-"Moved here from 2026-12-05: long ride missed Sat; replaces Sun Z2 45 min"
+"Moved here from 2026-12-05: long ride missed Sat; replaces Sun Z2 45 min",
+"Long ride and Strength C dropped: last day of W1, no slot left"
 ],
-"title": "W1 · Long ride 1.5 h + Strength C",
+"title": "✗ W1 · Long ride 1.5 h + Strength C",
 "min": 90,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W1 · Z2 45 min + Strength C"
 },

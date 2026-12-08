@@ -73,5 +73,14 @@
   "op": "replace",
   "date": "2026-12-05",
   "str": ""
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-06"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-06",
+  "text": "Long ride and Strength C dropped: last day of W1, no slot left"
  }
 ]
