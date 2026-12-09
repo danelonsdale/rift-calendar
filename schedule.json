@@ -159,10 +159,12 @@
 "ride": "Off the bike",
 "rideNote": "",
 "str": "Strength A: lower + pull (40 min)",
-"notes": [],
-"title": "W2 · Off · Strength A",
+"notes": [
+"Strength A moved to Thu Dec 10"
+],
+"title": "✗ W2 · Off · Strength A",
 "min": 0,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W2 · Off · Strength A"
 },
@@ -175,10 +177,10 @@
 "rideNote": "Conversational pace the whole ride.",
 "str": "",
 "notes": [],
-"title": "W2 · Trainer 1 h: Z2 steady",
+"title": "✓ W2 · Trainer 1 h: Z2 steady",
 "min": 60,
-"status": "planned",
-"actual": "",
+"status": "done",
+"actual": "Outdoor 40 min, 18.7 km",
 "base_title": "W2 · Trainer 1 h: Z2 steady"
 },
 {
@@ -203,9 +205,11 @@
 "rec": false,
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
-"str": "",
-"notes": [],
-"title": "W2 · Z2 30 min",
+"str": "Strength A: lower + pull (40 min)",
+"notes": [
+"Strength A moved here from Mon Dec 7 (missed)"
+],
+"title": "W2 · Z2 30 min + Strength A",
 "min": 30,
 "status": "planned",
 "actual": "",
