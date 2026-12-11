@@ -102,5 +102,20 @@
   "op": "done",
   "date": "2026-12-08",
   "actual": "Outdoor 40 min, 18.7 km"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-09"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-09",
+  "text": "Strength B moved to Sat Dec 12; Z2 not made up"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-12",
+  "str": "Strength B: upper + core (40 min)",
+  "why": "Strength B moved here from Wed Dec 9 (missed)"
  }
 ]
