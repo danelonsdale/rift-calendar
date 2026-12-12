@@ -207,13 +207,14 @@
 "rec": false,
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
-"str": "Strength A: lower + pull (40 min)",
+"str": "",
 "notes": [
-"Strength A moved here from Mon Dec 7 (missed)"
+"Strength A moved here from Mon Dec 7 (missed)",
+"Strength A dropped: already moved once; Z2 not made up"
 ],
-"title": "W2 · Z2 30 min + Strength A",
+"title": "✗ W2 · Z2 30 min",
 "min": 30,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W2 · Z2 30 min"
 },
