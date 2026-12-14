@@ -238,15 +238,17 @@
 "wk": 2,
 "ph": "Prep",
 "rec": false,
-"ride": "Long ride 2 h",
-"rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
-"str": "Strength B: upper + core (40 min)",
+"ride": "Moved to Sun Dec 13",
+"rideNote": "",
+"str": "",
 "notes": [
-"Strength B moved here from Wed Dec 9 (missed)"
+"Strength B moved here from Wed Dec 9 (missed)",
+"Moved to 2026-12-13",
+"Strength B dropped: already moved once"
 ],
-"title": "W2 · Long ride 2 h + Strength B",
-"min": 120,
-"status": "planned",
+"title": "↪ W2 · Moved to Sun Dec 13",
+"min": 0,
+"status": "moved",
 "actual": "",
 "base_title": "W2 · Long ride 2 h"
 },
@@ -255,12 +257,14 @@
 "wk": 2,
 "ph": "Prep",
 "rec": false,
-"ride": "Z2 1 h",
-"rideNote": "Conversational pace.",
+"ride": "Long ride 2 h",
+"rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
 "str": "Strength C: full body (30 min)",
-"notes": [],
-"title": "W2 · Z2 1 h + Strength C",
-"min": 60,
+"notes": [
+"Moved here from 2026-12-12: long ride missed Sat; replaces Sun Z2 1 h"
+],
+"title": "W2 · Long ride 2 h + Strength C",
+"min": 120,
 "status": "planned",
 "actual": "",
 "base_title": "W2 · Z2 1 h + Strength C"

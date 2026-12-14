@@ -131,5 +131,26 @@
   "op": "replace",
   "date": "2026-12-10",
   "str": ""
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-12"
+ },
+ {
+  "op": "move",
+  "from": "2026-12-12",
+  "to": "2026-12-13",
+  "ride_only": true,
+  "why": "long ride missed Sat; replaces Sun Z2 1 h"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-12",
+  "text": "Strength B dropped: already moved once"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-12",
+  "str": ""
  }
 ]
