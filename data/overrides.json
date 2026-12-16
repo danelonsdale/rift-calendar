@@ -161,5 +161,20 @@
   "op": "note",
   "date": "2026-12-13",
   "text": "Long ride and Strength C dropped: last day of W2, no slot left"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-14"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-14",
+  "text": "Strength A moved to Thu Dec 17"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-17",
+  "str": "Strength A: lower + pull (40 min)",
+  "why": "Strength A moved here from Mon Dec 14 (missed)"
  }
 ]
