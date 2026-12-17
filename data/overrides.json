@@ -176,5 +176,14 @@
   "date": "2026-12-17",
   "str": "Strength A: lower + pull (40 min)",
   "why": "Strength A moved here from Mon Dec 14 (missed)"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-15"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-15",
+  "text": "Z2 not made up"
  }
 ]

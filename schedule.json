@@ -295,10 +295,12 @@
 "ride": "Trainer 1h15: Z2 steady",
 "rideNote": "Conversational pace the whole ride.",
 "str": "",
-"notes": [],
-"title": "W3 · Trainer 1h15: Z2 steady",
+"notes": [
+"Z2 not made up"
+],
+"title": "✗ W3 · Trainer 1h15: Z2 steady",
 "min": 75,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W3 · Trainer 1h15: Z2 steady"
 },
