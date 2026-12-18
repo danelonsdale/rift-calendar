@@ -185,5 +185,20 @@
   "op": "note",
   "date": "2026-12-15",
   "text": "Z2 not made up"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-16"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-16",
+  "text": "Z2 not made up; Strength B moved to Sat Dec 19"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-19",
+  "str": "Strength B: upper + core (40 min)",
+  "why": "Strength B moved here from Wed Dec 16 (missed)"
  }
 ]
