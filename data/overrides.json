@@ -214,5 +214,14 @@
   "op": "replace",
   "date": "2026-12-17",
   "str": ""
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-19"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-19",
+  "text": "Not rescheduled: nothing logged in W3, waiting on Dane's call about repeating the week"
  }
 ]

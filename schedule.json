@@ -363,11 +363,12 @@
 "rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
 "str": "Strength B: upper + core (40 min)",
 "notes": [
-"Strength B moved here from Wed Dec 16 (missed)"
+"Strength B moved here from Wed Dec 16 (missed)",
+"Not rescheduled: nothing logged in W3, waiting on Dane's call about repeating the week"
 ],
-"title": "W3 · Long ride 2 h + Strength B",
+"title": "✗ W3 · Long ride 2 h + Strength B",
 "min": 120,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W3 · Long ride 2 h"
 },
