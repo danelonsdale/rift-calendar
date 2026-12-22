@@ -223,5 +223,14 @@
   "op": "note",
   "date": "2026-12-19",
   "text": "Not rescheduled: nothing logged in W3, waiting on Dane's call about repeating the week"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-20"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-20",
+  "text": "Not rescheduled: W3 fully missed, waiting on Dane's call about repeating the week"
  }
 ]

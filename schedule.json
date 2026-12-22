@@ -380,10 +380,12 @@
 "ride": "Z2 1h15",
 "rideNote": "Conversational pace.",
 "str": "Strength C: full body (30 min)",
-"notes": [],
-"title": "W3 · Z2 1h15 + Strength C",
+"notes": [
+"Not rescheduled: W3 fully missed, waiting on Dane's call about repeating the week"
+],
+"title": "✗ W3 · Z2 1h15 + Strength C",
 "min": 75,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W3 · Z2 1h15 + Strength C"
 },
