@@ -398,11 +398,12 @@
 "rideNote": "",
 "str": "Strength C, light: 2 sets each, nothing to failure",
 "notes": [
-"Recovery week: about 60% of normal volume. Sleep and eat well."
+"Recovery week: about 60% of normal volume. Sleep and eat well.",
+"Strength C (light) moved to Wed Dec 23"
 ],
-"title": "W4 · Off · Strength C",
+"title": "✗ W4 · Off · Strength C",
 "min": 0,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W4 · Off · Strength C"
 },
@@ -428,9 +429,11 @@
 "rec": true,
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
-"str": "",
-"notes": [],
-"title": "W4 · Z2 30 min",
+"str": "Strength C, light: 2 sets each, nothing to failure",
+"notes": [
+"Strength C moved here from Mon Dec 21 (missed)"
+],
+"title": "W4 · Z2 30 min + Strength C",
 "min": 30,
 "status": "planned",
 "actual": "",

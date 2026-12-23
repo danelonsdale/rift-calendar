@@ -232,5 +232,20 @@
   "op": "note",
   "date": "2026-12-20",
   "text": "Not rescheduled: W3 fully missed, waiting on Dane's call about repeating the week"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-21"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-21",
+  "text": "Strength C (light) moved to Wed Dec 23"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-23",
+  "str": "Strength C, light: 2 sets each, nothing to failure",
+  "why": "Strength C moved here from Mon Dec 21 (missed)"
  }
 ]
