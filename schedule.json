@@ -415,10 +415,12 @@
 "ride": "Trainer 30 min: Z2 easy with 4 × 30 s spin-ups",
 "rideNote": "Recovery week: keep it easy.",
 "str": "",
-"notes": [],
-"title": "W4 · Trainer 30 min: Z2 easy with 4 × 30 s spin-ups",
+"notes": [
+"Z2 not made up"
+],
+"title": "✗ W4 · Trainer 30 min: Z2 easy with 4 × 30 s spin-ups",
 "min": 30,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W4 · Trainer 30 min: Z2 easy with 4 × 30 s spin-ups"
 },
