@@ -256,5 +256,19 @@
   "op": "note",
   "date": "2026-12-22",
   "text": "Z2 not made up"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-23"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-23",
+  "text": "Z2 not made up; Strength C dropped: already moved once"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-23",
+  "str": ""
  }
 ]

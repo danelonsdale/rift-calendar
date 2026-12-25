@@ -431,13 +431,14 @@
 "rec": true,
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
-"str": "Strength C, light: 2 sets each, nothing to failure",
+"str": "",
 "notes": [
-"Strength C moved here from Mon Dec 21 (missed)"
+"Strength C moved here from Mon Dec 21 (missed)",
+"Z2 not made up; Strength C dropped: already moved once"
 ],
-"title": "W4 · Z2 30 min + Strength C",
+"title": "✗ W4 · Z2 30 min",
 "min": 30,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W4 · Z2 30 min"
 },
