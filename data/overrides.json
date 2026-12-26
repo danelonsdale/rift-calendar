@@ -270,5 +270,14 @@
   "op": "replace",
   "date": "2026-12-23",
   "str": ""
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-24"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-24",
+  "text": "Z2 not made up"
  }
 ]

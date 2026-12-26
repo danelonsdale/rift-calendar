@@ -450,10 +450,12 @@
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
 "str": "",
-"notes": [],
-"title": "W4 · Z2 30 min",
+"notes": [
+"Z2 not made up"
+],
+"title": "✗ W4 · Z2 30 min",
 "min": 30,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W4 · Z2 30 min"
 },
