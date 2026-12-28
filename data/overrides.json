@@ -279,5 +279,14 @@
   "op": "note",
   "date": "2026-12-24",
   "text": "Z2 not made up"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-26"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-26",
+  "text": "Long ride not rescheduled: second key session missed in W4, waiting on Dane's call about repeating the week"
  }
 ]

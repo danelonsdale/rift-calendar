@@ -482,10 +482,12 @@
 "ride": "Long ride 1.5 h",
 "rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
 "str": "",
-"notes": [],
-"title": "W4 · Long ride 1.5 h",
+"notes": [
+"Long ride not rescheduled: second key session missed in W4, waiting on Dane's call about repeating the week"
+],
+"title": "✗ W4 · Long ride 1.5 h",
 "min": 90,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W4 · Long ride 1.5 h"
 },
