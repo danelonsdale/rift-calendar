@@ -288,5 +288,24 @@
   "op": "note",
   "date": "2026-12-26",
   "text": "Long ride not rescheduled: second key session missed in W4, waiting on Dane's call about repeating the week"
+ },
+ {
+  "op": "done",
+  "date": "2026-12-26",
+  "actual": "Outdoor 67 min, 16.1 mi"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-26",
+  "text": "Correction: ride uploaded after the last sync; long ride logged done (74% of planned). Only one W4 key session missed, so no W4 repeat needed"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-27"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-27",
+  "text": "Z2 not made up"
  }
 ]

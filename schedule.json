@@ -483,12 +483,13 @@
 "rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
 "str": "",
 "notes": [
-"Long ride not rescheduled: second key session missed in W4, waiting on Dane's call about repeating the week"
+"Long ride not rescheduled: second key session missed in W4, waiting on Dane's call about repeating the week",
+"Correction: ride uploaded after the last sync; long ride logged done (74% of planned). Only one W4 key session missed, so no W4 repeat needed"
 ],
-"title": "✗ W4 · Long ride 1.5 h",
+"title": "✓ W4 · Long ride 1.5 h",
 "min": 90,
-"status": "missed",
-"actual": "",
+"status": "done",
+"actual": "Outdoor 67 min, 16.1 mi",
 "base_title": "W4 · Long ride 1.5 h"
 },
 {
@@ -499,10 +500,12 @@
 "ride": "Z2 30 min",
 "rideNote": "Conversational pace.",
 "str": "",
-"notes": [],
-"title": "W4 · Z2 30 min",
+"notes": [
+"Z2 not made up"
+],
+"title": "✗ W4 · Z2 30 min",
 "min": 30,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W4 · Z2 30 min"
 },
