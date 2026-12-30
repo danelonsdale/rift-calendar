@@ -517,10 +517,12 @@
 "ride": "Off the bike",
 "rideNote": "",
 "str": "Strength A: lower + pull (40 min)",
-"notes": [],
-"title": "W5 · Off · Strength A",
+"notes": [
+"Easy spin 18 min logged; Strength A not logged, moved to Tue Dec 29"
+],
+"title": "✗ W5 · Off · Strength A",
 "min": 0,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W5 · Off · Strength A"
 },
@@ -531,9 +533,11 @@
 "rec": false,
 "ride": "Trainer 1 h: Tempo 3 × 15 min Z3",
 "rideNote": "5 min easy between efforts. Z3 = 76–90% FTP.",
-"str": "",
-"notes": [],
-"title": "W5 · Trainer 1 h: Tempo 3 × 15 min Z3",
+"str": "Strength A: lower + pull (40 min)",
+"notes": [
+"Strength A moved here from Mon Dec 28 (missed)"
+],
+"title": "W5 · Trainer 1 h: Tempo 3 × 15 min Z3 + Strength A",
 "min": 60,
 "status": "planned",
 "actual": "",

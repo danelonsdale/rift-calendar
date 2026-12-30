@@ -307,5 +307,20 @@
   "op": "note",
   "date": "2026-12-27",
   "text": "Z2 not made up"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-28"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-28",
+  "text": "Easy spin 18 min logged; Strength A not logged, moved to Tue Dec 29"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-29",
+  "str": "Strength A: lower + pull (40 min)",
+  "why": "Strength A moved here from Mon Dec 28 (missed)"
  }
 ]
