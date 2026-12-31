@@ -322,5 +322,26 @@
   "date": "2026-12-29",
   "str": "Strength A: lower + pull (40 min)",
   "why": "Strength A moved here from Mon Dec 28 (missed)"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-29"
+ },
+ {
+  "op": "move",
+  "from": "2026-12-29",
+  "to": "2026-12-31",
+  "ride_only": true,
+  "why": "tempo missed Tue; replaces Thu Z2 45 min (48 h+ before Sat long ride)"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-29",
+  "str": ""
+ },
+ {
+  "op": "note",
+  "date": "2026-12-29",
+  "text": "Strength A dropped: already moved once"
  }
 ]

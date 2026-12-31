@@ -531,15 +531,17 @@
 "wk": 5,
 "ph": "Base 1",
 "rec": false,
-"ride": "Trainer 1 h: Tempo 3 × 15 min Z3",
-"rideNote": "5 min easy between efforts. Z3 = 76–90% FTP.",
-"str": "Strength A: lower + pull (40 min)",
+"ride": "Moved to Thu Dec 31",
+"rideNote": "",
+"str": "",
 "notes": [
-"Strength A moved here from Mon Dec 28 (missed)"
+"Strength A moved here from Mon Dec 28 (missed)",
+"Moved to 2026-12-31",
+"Strength A dropped: already moved once"
 ],
-"title": "W5 · Trainer 1 h: Tempo 3 × 15 min Z3 + Strength A",
-"min": 60,
-"status": "planned",
+"title": "↪ W5 · Moved to Thu Dec 31",
+"min": 0,
+"status": "moved",
 "actual": "",
 "base_title": "W5 · Trainer 1 h: Tempo 3 × 15 min Z3"
 },
@@ -563,12 +565,14 @@
 "wk": 5,
 "ph": "Base 1",
 "rec": false,
-"ride": "Z2 45 min",
-"rideNote": "Conversational pace.",
+"ride": "Trainer 1 h: Tempo 3 × 15 min Z3",
+"rideNote": "5 min easy between efforts. Z3 = 76–90% FTP.",
 "str": "",
-"notes": [],
-"title": "W5 · Z2 45 min",
-"min": 45,
+"notes": [
+"Moved here from 2026-12-29: tempo missed Tue; replaces Thu Z2 45 min (48 h+ before Sat long ride)"
+],
+"title": "W5 · Trainer 1 h: Tempo 3 × 15 min Z3",
+"min": 60,
 "status": "planned",
 "actual": "",
 "base_title": "W5 · Z2 45 min"
