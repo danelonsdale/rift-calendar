@@ -552,11 +552,13 @@
 "rec": false,
 "ride": "Z2 45 min",
 "rideNote": "Conversational pace.",
-"str": "Strength B: upper + core (40 min)",
-"notes": [],
-"title": "W5 · Z2 45 min + Strength B",
+"str": "",
+"notes": [
+"Z2 not made up; Strength B not logged, moved to Thu Dec 31"
+],
+"title": "✗ W5 · Z2 45 min",
 "min": 45,
-"status": "planned",
+"status": "missed",
 "actual": "",
 "base_title": "W5 · Z2 45 min + Strength B"
 },
@@ -567,14 +569,15 @@
 "rec": false,
 "ride": "Trainer 1 h: Tempo 3 × 15 min Z3",
 "rideNote": "5 min easy between efforts. Z3 = 76–90% FTP.",
-"str": "",
+"str": "Strength B: upper + core (40 min)",
 "notes": [
-"Moved here from 2026-12-29: tempo missed Tue; replaces Thu Z2 45 min (48 h+ before Sat long ride)"
+"Moved here from 2026-12-29: tempo missed Tue; replaces Thu Z2 45 min (48 h+ before Sat long ride)",
+"Strength B moved here from Wed Dec 30 (missed)"
 ],
-"title": "W5 · Trainer 1 h: Tempo 3 × 15 min Z3",
+"title": "✓ W5 · Trainer 1 h: Tempo 3 × 15 min Z3 + Strength B",
 "min": 60,
-"status": "planned",
-"actual": "",
+"status": "done",
+"actual": "Outdoor 60 min, 14.1 mi, avg 176 W",
 "base_title": "W5 · Z2 45 min"
 },
 {

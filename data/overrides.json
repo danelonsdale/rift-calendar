@@ -343,5 +343,30 @@
   "op": "note",
   "date": "2026-12-29",
   "text": "Strength A dropped: already moved once"
+ },
+ {
+  "op": "missed",
+  "date": "2026-12-30"
+ },
+ {
+  "op": "note",
+  "date": "2026-12-30",
+  "text": "Z2 not made up; Strength B not logged, moved to Thu Dec 31"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-30",
+  "str": ""
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-31",
+  "str": "Strength B: upper + core (40 min)",
+  "why": "Strength B moved here from Wed Dec 30 (missed)"
+ },
+ {
+  "op": "done",
+  "date": "2026-12-31",
+  "actual": "Outdoor 60 min, 14.1 mi, avg 176 W"
  }
 ]
