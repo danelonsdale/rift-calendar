@@ -368,5 +368,33 @@
   "op": "done",
   "date": "2026-12-31",
   "actual": "Outdoor 60 min, 14.1 mi, avg 176 W"
+ },
+ {
+  "op": "replace",
+  "date": "2026-12-31",
+  "str": ""
+ },
+ {
+  "op": "note",
+  "date": "2026-12-31",
+  "text": "Strength B dropped: not logged, already moved once"
+ },
+ {
+  "op": "replace",
+  "date": "2027-01-01",
+  "ride": "Long ride 2.5 h",
+  "rideNote": "Z2. Carbs 60 g/h on rides over 90 min.",
+  "min": 150,
+  "why": "Long ride done Friday instead of Sat Jan 2"
+ },
+ {
+  "op": "done",
+  "date": "2027-01-01",
+  "actual": "Outdoor 113 min (20 + 93), 33.4 mi, avg 171 W"
+ },
+ {
+  "op": "drop",
+  "date": "2027-01-02",
+  "why": "long ride done Fri Jan 1 (75% of planned time)"
  }
 ]

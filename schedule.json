@@ -569,12 +569,13 @@
 "rec": false,
 "ride": "Trainer 1 h: Tempo 3 × 15 min Z3",
 "rideNote": "5 min easy between efforts. Z3 = 76–90% FTP.",
-"str": "Strength B: upper + core (40 min)",
+"str": "",
 "notes": [
 "Moved here from 2026-12-29: tempo missed Tue; replaces Thu Z2 45 min (48 h+ before Sat long ride)",
-"Strength B moved here from Wed Dec 30 (missed)"
+"Strength B moved here from Wed Dec 30 (missed)",
+"Strength B dropped: not logged, already moved once"
 ],
-"title": "✓ W5 · Trainer 1 h: Tempo 3 × 15 min Z3 + Strength B",
+"title": "✓ W5 · Trainer 1 h: Tempo 3 × 15 min Z3",
 "min": 60,
 "status": "done",
 "actual": "Outdoor 60 min, 14.1 mi, avg 176 W",
@@ -585,14 +586,16 @@
 "wk": 5,
 "ph": "Base 1",
 "rec": false,
-"ride": "Off the bike",
-"rideNote": "",
+"ride": "Long ride 2.5 h",
+"rideNote": "Z2. Carbs 60 g/h on rides over 90 min.",
 "str": "Mobility 15 min",
-"notes": [],
-"title": "W5 · Off · Mobility 15 min",
-"min": 0,
-"status": "planned",
-"actual": "",
+"notes": [
+"Long ride done Friday instead of Sat Jan 2"
+],
+"title": "✓ W5 · Long ride 2.5 h",
+"min": 150,
+"status": "done",
+"actual": "Outdoor 113 min (20 + 93), 33.4 mi, avg 171 W",
 "base_title": "W5 · Off · Mobility 15 min"
 },
 {
@@ -600,12 +603,14 @@
 "wk": 5,
 "ph": "Base 1",
 "rec": false,
-"ride": "Long ride 2.5 h",
-"rideNote": "Z2. Trainer is fine if the weather is bad. Carbs 60 g/h on rides over 90 min.",
+"ride": "Rest",
+"rideNote": "",
 "str": "",
-"notes": [],
-"title": "W5 · Long ride 2.5 h",
-"min": 150,
+"notes": [
+"Dropped: long ride done Fri Jan 1 (75% of planned time)"
+],
+"title": "W5 · Rest",
+"min": 0,
 "status": "planned",
 "actual": "",
 "base_title": "W5 · Long ride 2.5 h"
